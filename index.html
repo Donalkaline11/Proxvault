@@ -3,6 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="format-detection" content="telephone=no">
 <title>Proxvault - eSIM, OTP & Proxies</title>
 <style>
 *{margin:0;padding:0;box-sizing:border-box;font-family:Arial,sans-serif}
@@ -11,7 +12,8 @@ header{display:flex;justify-content:space-between;align-items:center;padding:18p
 .logo{font-size:24px;font-weight:bold;white-space:nowrap}
 .logo span{color:#00FF88}
 nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
-.btn{background:#00FF88;color:black;padding:10px 20px;border-radius:20px;text-decoration:none;font-weight:bold;display:inline-block}
+.btn{background:#00FF88;color:black;padding:10px 20px;border-radius:20px;text-decoration:none;font-weight:bold;display:inline-block;border:none;cursor:pointer}
+.btn-white{background:white}
 .hero{text-align:center;padding:70px 20px}
 .hero h1{font-size:42px;line-height:1.2}
 .hero h1 span{color:#00FF88}
@@ -26,10 +28,23 @@ nav a{color:white;text-decoration:none;margin-left:20px;font-size:14px}
 .card ul{list-style:none;color:#ccc;font-size:14px;line-height:2}
 .pay-card{text-align:center}
 .pay-card .pay-icon{font-size:40px;margin-bottom:10px}
-.pay-card .pay-num{font-size:20px;font-weight:bold;color:white;margin:10px 0;background:#070B14;padding:10px;border-radius:10px}
+.pay-num{font-size:20px;font-weight:bold;color:white!important;margin:10px 0;background:#070B14;padding:10px;border-radius:10px;text-decoration:none!important}
+.pay-num a{color:white!important;text-decoration:none!important}
 .why{background:#0D1323;text-align:center}
 .why p{color:#aaa;max-width:600px;margin:10px auto;line-height:1.6}
 footer{text-align:center;padding:30px;color:#777;font-size:14px}
+/* CHECKOUT */
+.checkout{display:none;background:#0D1323;padding:30px 5%;border-top:2px solid #00FF88}
+.checkout-box{max-width:600px;margin:0 auto;background:#11182A;padding:25px;border-radius:20px;border:1px solid #00FF88}
+.checkout-box h2{color:#00FF88;margin-bottom:10px}
+.order-row{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid #222}
+.pay-opt{width:100%;text-align:left;background:#070B14;color:white;border:2px solid #222;padding:15px;border-radius:12px;margin:10px 0;cursor:pointer}
+.pay-opt.active{border-color:#00FF88;background:#0A2A1A}
+.pay-opt b{font-size:16px}
+.pay-details{background:#070B14;padding:15px;border-radius:12px;margin:10px 0;display:none}
+.pay-details.show{display:block}
+.copy-btn{background:white;color:black;border:none;padding:8px 14px;border-radius:20px;font-weight:bold;cursor:pointer;margin-top:8px}
+.input{width:100%;padding:12px;border-radius:10px;border:1px solid #333;background:#070B14;color:white;margin:10px 0}
 @media(max-width:600px){.hero h1{font-size:32px} nav{display:none} header{padding:14px 4%} .logo{font-size:20px} header .btn{padding:8px 14px;font-size:13px}}
 </style>
 </head>
@@ -42,7 +57,6 @@ footer{text-align:center;padding:30px;color:#777;font-size:14px}
     <a href="#whatsapp">WhatsApp Numbers</a>
     <a href="#proxy">Proxies</a>
     <a href="#pay">Pay</a>
-    <a href="#why">Why Us</a>
   </nav>
   <a class="btn" href="https://wa.me/233550450219">WhatsApp Us</a>
 </header>
@@ -51,57 +65,77 @@ footer{text-align:center;padding:30px;color:#777;font-size:14px}
   <h1>Fast eSIM, OTP Numbers & <span>Secure Proxies</span><br>For The Whole World.</h1>
   <p>Proxvault gives you instant eSIM data, WhatsApp / OTP numbers, and high-speed proxies for business and staying anonymous online.</p>
   <a class="btn" href="#esim">Shop eSIM →</a>
-  <a class="btn" style="background:white;margin-left:10px" href="#whatsapp">Buy OTP Number →</a>
+  <a class="btn btn-white" style="margin-left:10px" href="#whatsapp">Buy OTP Number →</a>
   <p style="font-size:13px;margin-top:20px">⚡ Instant Delivery • 🔒 99.9% Uptime • 💬 24/7 Support</p>
 </div>
 
 <div class="section" id="esim">
   <h2>🌍 eSIM Data Plans</h2>
   <div class="grid">
-    <div class="card">
-      <h3>USA eSIM</h3>
-      <p>Perfect for USA travel, TikTok, WhatsApp & calls.</p>
-      <div class="price">GH₵65</div>
-      <ul><li>✅ 1GB - 20GB Available</li><li>✅ 7 - 30 Days Validity</li><li>✅ 4G / 5G Speed</li><li>✅ QR Code in 1 Minute</li></ul><br>
-      <a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20USA%20eSIM%20-%20GH65">Buy Now</a>
-    </div>
-    <div class="card">
-      <h3>UK eSIM</h3>
-      <p>Stay connected in London & all UK cities.</p>
-      <div class="price">GH₵40</div>
-      <ul><li>✅ 1GB - 20GB Available</li><li>✅ 7 - 30 Days Validity</li><li>✅ 4G / 5G Speed</li><li>✅ Instant Activation</li></ul><br>
-      <a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20UK%20eSIM%20-%20GH40">Buy Now</a>
-    </div>
-    <div class="card">
-      <h3>Global eSIM</h3>
-      <p>One eSIM for 100+ countries. For travellers.</p>
-      <div class="price">GH₵120</div>
-      <ul><li>✅ Covers Europe, Asia, Africa</li><li>✅ No Roaming Charges</li><li>✅ Top-up Anytime</li><li>✅ Works on iPhone & Android</li></ul><br>
-      <a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Global%20eSIM%20-%20GH120">Buy Now</a>
-    </div>
+    <div class="card"><h3>USA eSIM</h3><p>Perfect for USA travel, TikTok, WhatsApp & calls.</p><div class="price">GH₵65</div><ul><li>✅ 1GB - 20GB Available</li><li>✅ 7 - 30 Days Validity</li><li>✅ 4G / 5G Speed</li></ul><br><button class="btn" onclick="buy('USA eSIM','GH₵65')">Buy Now</button></div>
+    <div class="card"><h3>UK eSIM</h3><p>Stay connected in London & all UK cities.</p><div class="price">GH₵40</div><ul><li>✅ 1GB - 20GB Available</li><li>✅ 7 - 30 Days Validity</li><li>✅ 4G / 5G Speed</li></ul><br><button class="btn" onclick="buy('UK eSIM','GH₵40')">Buy Now</button></div>
+    <div class="card"><h3>Global eSIM</h3><p>One eSIM for 100+ countries.</p><div class="price">GH₵120</div><ul><li>✅ Covers Europe, Asia, Africa</li><li>✅ No Roaming Charges</li><li>✅ Top-up Anytime</li></ul><br><button class="btn" onclick="buy('Global eSIM','GH₵120')">Buy Now</button></div>
   </div>
 </div>
 
 <div class="section" id="whatsapp">
   <h2>💬 WhatsApp Numbers</h2>
   <div class="grid">
-    <div class="card"><h3>🇺🇸 USA WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵65</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20USA%20WhatsApp%20Number%20-%20GH65">Buy Now</a></div>
-    <div class="card"><h3>🇬🇧 UK WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵48</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20UK%20WhatsApp%20Number%20-%20GH48">Buy Now</a></div>
-    <div class="card"><h3>🇳🇬 Nigeria WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵35</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Nigeria%20WhatsApp%20Number%20-%20GH35">Buy Now</a></div>
-    <div class="card"><h3>🇩🇪 Germany WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵55</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Germany%20WhatsApp%20Number%20-%20GH55">Buy Now</a></div>
-    <div class="card"><h3>🇬🇭 Ghana WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵40</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Ghana%20WhatsApp%20Number%20-%20GH40">Buy Now</a></div>
-    <div class="card"><h3>🇨🇦 Canada WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵35</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Canada%20WhatsApp%20Number%20-%20GH35">Buy Now</a></div>
-    <div class="card"><h3>🇭🇰 Hong Kong WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵70</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Hong%20Kong%20WhatsApp%20Number%20-%20GH70">Buy Now</a></div>
-    <div class="card"><h3>🇿🇦 South Africa WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵20</div><ul><li>✅ Works for WhatsApp</li><li>✅ Instant Delivery</li><li>✅ OTP Supported</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20South%20Africa%20WhatsApp%20Number%20-%20GH20">Buy Now</a></div>
+    <div class="card"><h3>🇺🇸 USA WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵65</div><br><button class="btn" onclick="buy('USA WhatsApp Number','GH₵65')">Buy Now</button></div>
+    <div class="card"><h3>🇬🇧 UK WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵48</div><br><button class="btn" onclick="buy('UK WhatsApp Number','GH₵48')">Buy Now</button></div>
+    <div class="card"><h3>🇳🇬 Nigeria WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵35</div><br><button class="btn" onclick="buy('Nigeria WhatsApp Number','GH₵35')">Buy Now</button></div>
+    <div class="card"><h3>🇩🇪 Germany WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵55</div><br><button class="btn" onclick="buy('Germany WhatsApp Number','GH₵55')">Buy Now</button></div>
+    <div class="card"><h3>🇬🇭 Ghana WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵40</div><br><button class="btn" onclick="buy('Ghana WhatsApp Number','GH₵40')">Buy Now</button></div>
+    <div class="card"><h3>🇨🇦 Canada WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵35</div><br><button class="btn" onclick="buy('Canada WhatsApp Number','GH₵35')">Buy Now</button></div>
+    <div class="card"><h3>🇭🇰 Hong Kong WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵70</div><br><button class="btn" onclick="buy('Hong Kong WhatsApp Number','GH₵70')">Buy Now</button></div>
+    <div class="card"><h3>🇿🇦 South Africa WhatsApp Number</h3><p>For WhatsApp, Telegram, verification & business.</p><div class="price">GH₵20</div><br><button class="btn" onclick="buy('South Africa WhatsApp Number','GH₵20')">Buy Now</button></div>
   </div>
 </div>
 
 <div class="section" id="proxy">
   <h2>🛡️ Premium Proxies</h2>
   <div class="grid">
-    <div class="card"><h3>Residential Proxies</h3><p>Real home IPs. Best for sneaker bots, scraping & ads.</p><div class="price">GH₵60 / GB</div><ul><li>✅ 190+ Countries</li><li>✅ Rotating & Sticky IPs</li><li>✅ Unlimited Threads</li><li>✅ 99.9% Success Rate</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Residential%20Proxy%20-%20GH60">Buy Now</a></div>
-    <div class="card"><h3>Datacenter Proxies</h3><p>Super fast. Best for speed & bulk tasks.</p><div class="price">GH₵35 / IP</div><ul><li>✅ 1Gbps Speed</li><li>✅ Dedicated IPs</li><li>✅ Unlimited Bandwidth</li><li>✅ HTTP / SOCKS5</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Datacenter%20Proxy%20-%20GH35">Buy Now</a></div>
-    <div class="card"><h3>Mobile Proxies</h3><p>Real 4G mobile IPs. Hardest to block.</p><div class="price">GH₵240 / Month</div><ul><li>✅ USA / UK / Ghana IPs</li><li>✅ Auto IP Rotation</li><li>✅ Perfect for TikTok & IG</li><li>✅ No Bans</li></ul><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20Mobile%20Proxy%20-%20GH240">Buy Now</a></div>
+    <div class="card"><h3>Residential Proxies</h3><p>Real home IPs. Best for sneaker bots, scraping & ads.</p><div class="price">GH₵60 / GB</div><br><button class="btn" onclick="buy('Residential Proxy','GH₵60 / GB')">Buy Now</button></div>
+    <div class="card"><h3>Datacenter Proxies</h3><p>Super fast. Best for speed & bulk tasks.</p><div class="price">GH₵35 / IP</div><br><button class="btn" onclick="buy('Datacenter Proxy','GH₵35 / IP')">Buy Now</button></div>
+    <div class="card"><h3>Mobile Proxies</h3><p>Real 4G mobile IPs. Hardest to block.</p><div class="price">GH₵240 / Month</div><br><button class="btn" onclick="buy('Mobile Proxy','GH₵240 / Month')">Buy Now</button></div>
+  </div>
+</div>
+
+<!-- CHECKOUT / PAYMENT PAGE -->
+<div class="checkout" id="checkout">
+  <div class="checkout-box">
+    <h2>🧾 Checkout</h2>
+    <p style="color:#aaa;font-size:14px">You are buying:</p>
+    <div class="order-row"><span id="orderName">USA eSIM</span><b id="orderPrice" style="color:#00FF88">GH₵65</b></div>
+    <div class="order-row"><span>Delivery</span><b>Instant - Less than 5 mins</b></div>
+    <div class="order-row"><span>Total To Pay</span><b id="orderTotal" style="color:#00FF88;font-size:20px">GH₵65</b></div>
+
+    <h3 style="margin-top:20px">1. Choose Payment Method</h3>
+    <button class="pay-opt active" onclick="showPay('momo',this)"><b>🟡 MTN MoMo</b><br><span style="color:#aaa;font-size:13px">055 038 9201 - Abdulai Bong-ire-naa Musah</span></button>
+    <button class="pay-opt" onclick="showPay('telecel',this)"><b>🔴 Telecel Cash</b><br><span style="color:#aaa;font-size:13px">020 463 8291 - Sylvia Sorkuu</span></button>
+    <button class="pay-opt" onclick="showPay('bank',this)"><b>🏦 Bank Transfer</b><br><span style="color:#aaa;font-size:13px">Chat us for account number</span></button>
+    <button class="pay-opt" onclick="showPay('usdt',this)"><b>₿ USDT / PayPal</b><br><span style="color:#aaa;font-size:13px">For international customers</span></button>
+
+    <div id="pay-momo" class="pay-details show">
+      <p>Send <b id="momoAmount">GH₵65</b> to:</p>
+      <p style="font-size:20px;font-weight:bold;margin:8px 0">055 038 9201</p>
+      <p>Name: Abdulai Bong-ire-naa Musah</p>
+      <button class="copy-btn" onclick="copyText('0550389201')">📋 Copy Number</button>
+    </div>
+    <div id="pay-telecel" class="pay-details">
+      <p>Send <b id="telecelAmount">GH₵65</b> to:</p>
+      <p style="font-size:20px;font-weight:bold;margin:8px 0">020 463 8291</p>
+      <p>Name: Sylvia Sorkuu</p>
+      <button class="copy-btn" onclick="copyText('0204638291')">📋 Copy Number</button>
+    </div>
+    <div id="pay-bank" class="pay-details"><p>Tap below, we go send you bank account number for WhatsApp.</p></div>
+    <div id="pay-usdt" class="pay-details"><p>Tap below, we go send you USDT wallet / PayPal for WhatsApp.</p></div>
+
+    <h3 style="margin-top:15px">2. Your WhatsApp Number</h3>
+    <input class="input" id="buyerPhone" placeholder="Enter your WhatsApp number e.g. 0551234567">
+    <p style="color:#aaa;font-size:13px">After you pay, tap "I Have Paid" - we go confirm and deliver for WhatsApp in less than 5 mins.</p>
+    <button class="btn" style="width:100%;padding:15px;font-size:16px;margin-top:15px" onclick="confirmPay()">✅ I Have Paid - Send Receipt</button>
+    <p style="text-align:center;margin-top:12px"><a href="#" onclick="document.getElementById('checkout').style.display='none';return false" style="color:#aaa;font-size:13px">Cancel order</a></p>
   </div>
 </div>
 
@@ -109,23 +143,48 @@ footer{text-align:center;padding:30px;color:#777;font-size:14px}
   <h2>💰 How To Pay</h2>
   <p style="text-align:center;color:#aaa;max-width:600px;margin:0 auto 30px;line-height:1.6">Pay, screenshot your payment, send am for WhatsApp. We go deliver in less than 5 minutes.</p>
   <div class="grid">
-    <div class="card pay-card"><div class="pay-icon">🟡</div><h3>MTN MoMo</h3><div class="pay-num">055 038 9201</div><p>Name: Abdulai Bong-ire-naa Musah<br>Send payment & screenshot</p><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20just%20paid%20with%20MTN%20MoMo">I Have Paid</a></div>
-    <div class="card pay-card"><div class="pay-icon">🔴</div><h3>Telecel Cash</h3><div class="pay-num">020 463 8291</div><p>Name: Sylvia Sorkuu<br>Send payment & screenshot</p><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20just%20paid%20with%20Telecel%20Cash">I Have Paid</a></div>
+    <div class="card pay-card"><div class="pay-icon">🟡</div><h3>MTN MoMo</h3><div class="pay-num">055 038 9201</div><p>Name: Abdulai Bong-ire-naa Musah</p><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20just%20paid%20with%20MTN%20MoMo">I Have Paid</a></div>
+    <div class="card pay-card"><div class="pay-icon">🔴</div><h3>Telecel Cash</h3><div class="pay-num">020 463 8291</div><p>Name: Sylvia Sorkuu</p><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20just%20paid%20with%20Telecel%20Cash">I Have Paid</a></div>
     <div class="card pay-card"><div class="pay-icon">🏦</div><h3>Bank Transfer</h3><div class="pay-num">Chat Us For Details</div><p>We go send you account number for WhatsApp</p><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20to%20pay%20with%20Bank%20Transfer">Get Account No.</a></div>
     <div class="card pay-card"><div class="pay-icon">₿</div><h3>USDT / PayPal</h3><div class="pay-num">Chat Us For Wallet</div><p>For international customers</p><br><a class="btn" href="https://wa.me/233550450219?text=Hi%20Proxvault,%20I%20want%20to%20pay%20with%20USDT%20/%20PayPal">Get Wallet</a></div>
   </div>
 </div>
 
-<div class="section why" id="why">
-  <h2>Why Choose Proxvault?</h2>
-  <p>We deliver in less than 5 minutes. We accept MTN MoMo, Telecel Cash, Bank Transfer, USDT & PayPal. If it doesn't work, we refund or replace - no wahala.</p>
-  <br><a class="btn" href="https://wa.me/233550450219">Chat On WhatsApp</a>
-</div>
+<div class="section why"><h2>Why Choose Proxvault?</h2><p>We deliver in less than 5 minutes. We accept MTN MoMo, Telecel Cash, Bank Transfer, USDT & PayPal. If it doesn't work, we refund or replace - no wahala.</p><br><a class="btn" href="https://wa.me/233550450219">Chat On WhatsApp</a></div>
 
-<footer>
-  © 2026 Proxvault. All rights reserved. | eSIM • Proxies • VPN<br>
-  Made for the world, from Ghana. | WhatsApp: +233 55 045 0219
-</footer>
+<footer>© 2026 Proxvault. All rights reserved. | eSIM • Proxies • VPN<br>Made for the world, from Ghana. | WhatsApp: +233 55 045 0219</footer>
 
+<script>
+let currentProduct='USA eSIM';
+let currentPrice='GH₵65';
+let currentPay='MTN MoMo';
+function buy(name,price){
+  currentProduct=name; currentPrice=price;
+  document.getElementById('orderName').innerText=name;
+  document.getElementById('orderPrice').innerText=price;
+  document.getElementById('orderTotal').innerText=price;
+  document.getElementById('momoAmount').innerText=price;
+  document.getElementById('telecelAmount').innerText=price;
+  document.getElementById('checkout').style.display='block';
+  document.getElementById('checkout').scrollIntoView({behavior:'smooth'});
+}
+function showPay(id,btn){
+  currentPay = id=='momo'?'MTN MoMo': id=='telecel'?'Telecel Cash': id=='bank'?'Bank Transfer':'USDT / PayPal';
+  document.querySelectorAll('.pay-opt').forEach(b=>b.classList.remove('active'));
+  btn.classList.add('active');
+  document.querySelectorAll('.pay-details').forEach(d=>d.classList.remove('show'));
+  document.getElementById('pay-'+id).classList.add('show');
+}
+function copyText(t){
+  navigator.clipboard.writeText(t);
+  alert('Copied: '+t);
+}
+function confirmPay(){
+  let phone=document.getElementById('buyerPhone').value;
+  if(!phone){alert('Please enter your WhatsApp number first');return;}
+  let msg='Hi Proxvault, I HAVE PAID ✅%0A%0AProduct: '+encodeURIComponent(currentProduct)+'%0APrice: '+encodeURIComponent(currentPrice)+'%0APayment: '+encodeURIComponent(currentPay)+'%0AMy WhatsApp: '+encodeURIComponent(phone)+'%0A%0AI go send screenshot now.';
+  window.open('https://wa.me/233550450219?text='+msg,'_blank');
+}
+</script>
 </body>
 </html>
